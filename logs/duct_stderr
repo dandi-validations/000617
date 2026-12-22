@@ -1,0 +1,1232 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-22 14:39:55,543 [    INFO] Validating 1197 files
+2026-12-22 14:40:17,899 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:18,866 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:19,030 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:20,140 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:20,146 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:20,382 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:20,499 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:22,598 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:40:25,394 [    INFO] [1/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514886-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:25,394 [    INFO] [2/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648024-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:27,202 [    INFO] [3/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103235_ophys.nwb: OK
+2026-12-22 14:40:27,558 [    INFO] [4/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856897-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:27,893 [    INFO] [5/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217323_ophys.nwb: OK
+2026-12-22 14:40:28,229 [    INFO] [6/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958491_ophys.nwb: OK
+2026-12-22 14:40:28,615 [    INFO] [7/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648022_ophys.nwb: 1 issue
+2026-12-22 14:40:30,293 [    INFO] [8/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103229_ophys.nwb: OK
+2026-12-22 14:40:42,334 [    INFO] [9/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648025-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:45,029 [    INFO] [10/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217325-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:46,783 [    INFO] [11/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648035_ophys.nwb: 1 issue
+2026-12-22 14:40:46,933 [    INFO] [12/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217319-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:47,033 [    INFO] [13/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856905-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:40:49,274 [    INFO] [14/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217316_ophys.nwb: OK
+2026-12-22 14:40:49,982 [    INFO] [15/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217313_ophys.nwb: OK
+2026-12-22 14:40:51,165 [    INFO] [16/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514889_ophys.nwb: OK
+2026-12-22 14:41:02,295 [    INFO] [17/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958495_ophys.nwb: OK
+2026-12-22 14:41:04,499 [    INFO] [18/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958494_ophys.nwb: OK
+2026-12-22 14:41:05,191 [    INFO] [19/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217320_ophys.nwb: OK
+2026-12-22 14:41:05,375 [    INFO] [20/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958488-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:06,858 [    INFO] [21/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648024_ophys.nwb: OK
+2026-12-22 14:41:09,304 [    INFO] [22/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648027_ophys.nwb: OK
+2026-12-22 14:41:10,765 [    INFO] [23/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217325_ophys.nwb: OK
+2026-12-22 14:41:11,693 [    INFO] [24/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514887_ophys.nwb: OK
+2026-12-22 14:41:19,012 [    INFO] [25/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648031-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:21,461 [    INFO] [26/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217313-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:22,850 [    INFO] [27/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217317_ophys.nwb: OK
+2026-12-22 14:41:24,074 [    INFO] [28/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856906_ophys.nwb: OK
+2026-12-22 14:41:25,087 [    INFO] [29/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103234_ophys.nwb: OK
+2026-12-22 14:41:27,457 [    INFO] [30/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217322_ophys.nwb: OK
+2026-12-22 14:41:27,479 [    INFO] [31/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958486_ophys.nwb: OK
+2026-12-22 14:41:30,658 [    INFO] [32/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856903_ophys.nwb: OK
+2026-12-22 14:41:38,845 [    INFO] [33/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958492_ophys.nwb: OK
+2026-12-22 14:41:40,966 [    INFO] [34/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217320-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:41,495 [    INFO] [35/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514879_ophys.nwb: 1 issue
+2026-12-22 14:41:41,782 [    INFO] [36/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958497_ophys.nwb: OK
+2026-12-22 14:41:42,915 [    INFO] [37/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103231-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:46,796 [    INFO] [38/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103232_ophys.nwb: OK
+2026-12-22 14:41:47,460 [    INFO] [39/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856900_ophys.nwb: OK
+2026-12-22 14:41:48,072 [    INFO] [40/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514883-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:53,461 [    INFO] [41/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856899-raw-movies_ophys.nwb: 3 issues
+2026-12-22 14:41:57,727 [    INFO] [42/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103234-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:41:59,865 [    INFO] [43/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103237_ophys.nwb: OK
+2026-12-22 14:42:00,562 [    INFO] [44/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648025_ophys.nwb: OK
+2026-12-22 14:42:01,848 [    INFO] [45/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648031_ophys.nwb: OK
+2026-12-22 14:42:04,245 [    INFO] [46/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648022-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:04,434 [    INFO] [47/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856906-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:05,230 [    INFO] [48/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648032-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:10,681 [    INFO] [49/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958486-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:16,135 [    INFO] [50/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648035-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:17,189 [    INFO] [51/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217319_ophys.nwb: OK
+2026-12-22 14:42:17,564 [    INFO] [52/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958488_ophys.nwb: OK
+2026-12-22 14:42:19,526 [    INFO] [53/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103241-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:22,190 [    INFO] [54/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856899_ophys.nwb: 1 issue
+2026-12-22 14:42:22,960 [    INFO] [55/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514889-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:24,053 [    INFO] [56/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103238_ophys.nwb: OK
+2026-12-22 14:42:30,045 [    INFO] [57/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514887-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:34,188 [    INFO] [58/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856905_ophys.nwb: OK
+2026-12-22 14:42:35,837 [    INFO] [59/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958489-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:36,276 [    INFO] [60/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103229-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:39,723 [    INFO] [61/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648032_ophys.nwb: 1 issue
+2026-12-22 14:42:40,936 [    INFO] [62/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217316-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:40,988 [    INFO] [63/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217323-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:42,925 [    INFO] [64/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856900-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:49,449 [    INFO] [65/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958495-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:53,845 [    INFO] [66/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856908-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:55,109 [    INFO] [67/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856897_ophys.nwb: 1 issue
+2026-12-22 14:42:55,768 [    INFO] [68/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514877_ophys.nwb: OK
+2026-12-22 14:42:57,642 [    INFO] [69/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648027-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:42:58,888 [    INFO] [70/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648028_ophys.nwb: OK
+2026-12-22 14:42:59,700 [    INFO] [71/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514884_ophys.nwb: OK
+2026-12-22 14:43:01,779 [    INFO] [72/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958492-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:07,250 [    INFO] [73/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103232-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:10,606 [    INFO] [74/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856902-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:11,859 [    INFO] [75/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856903-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:13,964 [    INFO] [76/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514886_ophys.nwb: OK
+2026-12-22 14:43:15,387 [    INFO] [77/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103241_ophys.nwb: OK
+2026-12-22 14:43:17,016 [    INFO] [78/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958491-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:17,093 [    INFO] [79/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103235-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:21,132 [    INFO] [80/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103231_ophys.nwb: OK
+2026-12-22 14:43:27,657 [    INFO] [81/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958489_ophys.nwb: OK
+2026-12-22 14:43:30,869 [    INFO] [82/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217317-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:30,925 [    INFO] [83/1197] sub-686385/sub-686385_ses-1307521141-acq-1307648028-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:31,446 [    INFO] [84/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514884-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:31,877 [    INFO] [85/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514880_ophys.nwb: OK
+2026-12-22 14:43:33,751 [    INFO] [86/1197] sub-686385/sub-686385_ses-1310107209-acq-1310217322-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:36,656 [    INFO] [87/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958497-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:40,533 [    INFO] [88/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856902_ophys.nwb: OK
+2026-12-22 14:43:45,559 [    INFO] [89/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514883_ophys.nwb: OK
+2026-12-22 14:43:48,502 [    INFO] [90/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103238-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:50,102 [    INFO] [91/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514877-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:51,470 [    INFO] [92/1197] sub-686385/sub-686385_ses-1309865956-acq-1309958494-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:52,223 [    INFO] [93/1197] sub-686385/sub-686385_ses-1308971336-acq-1309103237-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:52,694 [    INFO] [94/1197] sub-686385/sub-686385_ses-1307741527-acq-1307856908_ophys.nwb: OK
+2026-12-22 14:43:53,639 [    INFO] [95/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514880-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:43:58,729 [    INFO] [96/1197] sub-686385/sub-686385_ses-1308441820-acq-1308514879-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:04,884 [    INFO] [97/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305862_ophys.nwb: OK
+2026-12-22 14:44:05,709 [    INFO] [98/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598922_ophys.nwb: OK
+2026-12-22 14:44:09,757 [    INFO] [99/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082633_ophys.nwb: OK
+2026-12-22 14:44:09,963 [    INFO] [100/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082623-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:10,327 [    INFO] [101/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598906_ophys.nwb: OK
+2026-12-22 14:44:10,790 [    INFO] [102/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305864_ophys.nwb: OK
+2026-12-22 14:44:11,405 [    INFO] [103/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598911_ophys.nwb: OK
+2026-12-22 14:44:15,954 [    INFO] [104/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555178-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:24,495 [    INFO] [105/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598919_ophys.nwb: OK
+2026-12-22 14:44:24,526 [    INFO] [106/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082627_ophys.nwb: OK
+2026-12-22 14:44:27,688 [    INFO] [107/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864454-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:30,567 [    INFO] [108/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555172-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:30,623 [    INFO] [109/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555173_ophys.nwb: OK
+2026-12-22 14:44:30,809 [    INFO] [110/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082630-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:31,547 [    INFO] [111/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555178_ophys.nwb: OK
+2026-12-22 14:44:33,305 [    INFO] [112/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598919-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:43,493 [    INFO] [113/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305862-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:43,654 [    INFO] [114/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864445_ophys.nwb: OK
+2026-12-22 14:44:45,667 [    INFO] [115/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555170-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:48,726 [    INFO] [116/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082624-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:49,572 [    INFO] [117/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598915-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:44:49,957 [    INFO] [118/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598917_ophys.nwb: OK
+2026-12-22 14:44:50,081 [    INFO] [119/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864454_ophys.nwb: OK
+2026-12-22 14:44:50,859 [    INFO] [120/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305861-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:00,921 [    INFO] [121/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864452-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:01,567 [    INFO] [122/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082627-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:05,393 [    INFO] [123/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082633-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:07,713 [    INFO] [124/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598913_ophys.nwb: OK
+2026-12-22 14:45:07,785 [    INFO] [125/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598917-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:08,938 [    INFO] [126/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864445-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:09,009 [    INFO] [127/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598906-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:09,189 [    INFO] [128/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305864-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:18,700 [    INFO] [129/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598910_ophys.nwb: OK
+2026-12-22 14:45:19,509 [    INFO] [130/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082631-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:23,488 [    INFO] [131/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864451_ophys.nwb: OK
+2026-12-22 14:45:23,521 [    INFO] [132/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864443-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:26,673 [    INFO] [133/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864449_ophys.nwb: OK
+2026-12-22 14:45:28,473 [    INFO] [134/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598922-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:29,708 [    INFO] [135/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082628-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:30,981 [    INFO] [136/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555172_ophys.nwb: OK
+2026-12-22 14:45:35,639 [    INFO] [137/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598910-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:37,648 [    INFO] [138/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305868_ophys.nwb: OK
+2026-12-22 14:45:41,457 [    INFO] [139/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305865-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:43,151 [    INFO] [140/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082630_ophys.nwb: OK
+2026-12-22 14:45:44,107 [    INFO] [141/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598915_ophys.nwb: OK
+2026-12-22 14:45:46,360 [    INFO] [142/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082624_ophys.nwb: OK
+2026-12-22 14:45:47,072 [    INFO] [143/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864449-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:48,819 [    INFO] [144/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305865_ophys.nwb: OK
+2026-12-22 14:45:54,039 [    INFO] [145/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598911-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:45:54,137 [    INFO] [146/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864446_ophys.nwb: OK
+2026-12-22 14:45:58,919 [    INFO] [147/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082621-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:04,130 [    INFO] [148/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864452_ophys.nwb: OK
+2026-12-22 14:46:05,086 [    INFO] [149/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555175-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:05,143 [    INFO] [150/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305859-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:05,627 [    INFO] [151/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305870_ophys.nwb: OK
+2026-12-22 14:46:06,633 [    INFO] [152/1197] sub-703100/sub-703100_ses-1327857277-acq-1328598913-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:12,639 [    INFO] [153/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305867-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:13,803 [    INFO] [154/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555176_ophys.nwb: OK
+2026-12-22 14:46:18,850 [    INFO] [155/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555179_ophys.nwb: OK
+2026-12-22 14:46:21,917 [    INFO] [156/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555182-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:23,460 [    INFO] [157/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305870-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:24,950 [    INFO] [158/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082631_ophys.nwb: OK
+2026-12-22 14:46:25,235 [    INFO] [159/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305861_ophys.nwb: OK
+2026-12-22 14:46:25,890 [    INFO] [160/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555173-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:30,418 [    INFO] [161/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555170_ophys.nwb: OK
+2026-12-22 14:46:33,393 [    INFO] [162/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555182_ophys.nwb: OK
+2026-12-22 14:46:37,252 [    INFO] [163/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305867_ophys.nwb: OK
+2026-12-22 14:46:39,169 [    INFO] [164/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555179-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:42,346 [    INFO] [165/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082621_ophys.nwb: OK
+2026-12-22 14:46:44,183 [    INFO] [166/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555176-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:45,894 [    INFO] [167/1197] sub-703100/sub-703100_ses-1326435192-acq-1326555175_ophys.nwb: OK
+2026-12-22 14:46:46,254 [    INFO] [168/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082623_ophys.nwb: OK
+2026-12-22 14:46:46,791 [    INFO] [169/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864451-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:51,769 [    INFO] [170/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305859_ophys.nwb: OK
+2026-12-22 14:46:55,527 [    INFO] [171/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864448-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:46:56,267 [    INFO] [172/1197] sub-703100/sub-703100_ses-1326968266-acq-1327082628_ophys.nwb: OK
+2026-12-22 14:46:59,803 [    INFO] [173/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864448_ophys.nwb: OK
+2026-12-22 14:47:02,148 [    INFO] [174/1197] sub-703100/sub-703100_ses-1326196206-acq-1326305868-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:02,493 [    INFO] [175/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864446-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:05,430 [    INFO] [176/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743202_ophys.nwb: OK
+2026-12-22 14:47:05,549 [    INFO] [177/1197] sub-703100/sub-703100_ses-1325713091-acq-1325864443_ophys.nwb: 1 issue
+2026-12-22 14:47:10,529 [    INFO] [178/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323728_ophys.nwb: OK
+2026-12-22 14:47:12,016 [    INFO] [179/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372507-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:17,372 [    INFO] [180/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856922_ophys.nwb: OK
+2026-12-22 14:47:18,272 [    INFO] [181/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743194-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:18,303 [    INFO] [182/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648571_ophys.nwb: OK
+2026-12-22 14:47:20,683 [    INFO] [183/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648574-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:22,910 [    INFO] [184/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648573-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:25,346 [    INFO] [185/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648574_ophys.nwb: OK
+2026-12-22 14:47:28,089 [    INFO] [186/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372512-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:28,998 [    INFO] [187/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856916-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:34,465 [    INFO] [188/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372515-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:35,026 [    INFO] [189/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743200-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:38,214 [    INFO] [190/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323730_ophys.nwb: OK
+2026-12-22 14:47:40,019 [    INFO] [191/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648579_ophys.nwb: OK
+2026-12-22 14:47:40,176 [    INFO] [192/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323733-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:42,404 [    INFO] [193/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743205-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:46,081 [    INFO] [194/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323734-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:47,634 [    INFO] [195/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743205_ophys.nwb: OK
+2026-12-22 14:47:54,539 [    INFO] [196/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743199-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:54,764 [    INFO] [197/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323733_ophys.nwb: OK
+2026-12-22 14:47:55,141 [    INFO] [198/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856914_ophys.nwb: OK
+2026-12-22 14:47:57,356 [    INFO] [199/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372510-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:58,780 [    INFO] [200/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323730-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:47:59,817 [    INFO] [201/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323725-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:05,698 [    INFO] [202/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323734_ophys.nwb: OK
+2026-12-22 14:48:06,414 [    INFO] [203/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648577_ophys.nwb: OK
+2026-12-22 14:48:11,840 [    INFO] [204/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743202-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:12,742 [    INFO] [205/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648570_ophys.nwb: OK
+2026-12-22 14:48:15,044 [    INFO] [206/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648576-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:15,139 [    INFO] [207/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743200_ophys.nwb: OK
+2026-12-22 14:48:17,136 [    INFO] [208/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856913-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:17,772 [    INFO] [209/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648570-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:25,305 [    INFO] [210/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323725_ophys.nwb: OK
+2026-12-22 14:48:26,270 [    INFO] [211/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856919_ophys.nwb: OK
+2026-12-22 14:48:27,574 [    INFO] [212/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372518-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:29,021 [    INFO] [213/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743196-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:32,411 [    INFO] [214/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372509_ophys.nwb: OK
+2026-12-22 14:48:32,835 [    INFO] [215/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648568-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:32,975 [    INFO] [216/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372518_ophys.nwb: OK
+2026-12-22 14:48:34,585 [    INFO] [217/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323731-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:42,223 [    INFO] [218/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372509-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:46,151 [    INFO] [219/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648568_ophys.nwb: OK
+2026-12-22 14:48:46,433 [    INFO] [220/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323731_ophys.nwb: OK
+2026-12-22 14:48:47,072 [    INFO] [221/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856920_ophys.nwb: OK
+2026-12-22 14:48:51,434 [    INFO] [222/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743196_ophys.nwb: OK
+2026-12-22 14:48:52,613 [    INFO] [223/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648573_ophys.nwb: OK
+2026-12-22 14:48:53,011 [    INFO] [224/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856922-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:48:53,152 [    INFO] [225/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372515_ophys.nwb: OK
+2026-12-22 14:48:59,759 [    INFO] [226/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856919-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:04,920 [    INFO] [227/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743194_ophys.nwb: OK
+2026-12-22 14:49:05,190 [    INFO] [228/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372512_ophys.nwb: OK
+2026-12-22 14:49:05,877 [    INFO] [229/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323727_ophys.nwb: OK
+2026-12-22 14:49:09,761 [    INFO] [230/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372507_ophys.nwb: OK
+2026-12-22 14:49:11,297 [    INFO] [231/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323727-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:11,755 [    INFO] [232/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372516_ophys.nwb: OK
+2026-12-22 14:49:12,115 [    INFO] [233/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323728-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:18,832 [    INFO] [234/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856911_ophys.nwb: OK
+2026-12-22 14:49:22,966 [    INFO] [235/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648577-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:23,030 [    INFO] [236/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372513-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:25,079 [    INFO] [237/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648576_ophys.nwb: OK
+2026-12-22 14:49:28,171 [    INFO] [238/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743199_ophys.nwb: OK
+2026-12-22 14:49:29,478 [    INFO] [239/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648579-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:30,983 [    INFO] [240/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856917-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:31,234 [    INFO] [241/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372513_ophys.nwb: OK
+2026-12-22 14:49:36,714 [    INFO] [242/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743203_ophys.nwb: OK
+2026-12-22 14:49:39,371 [    INFO] [243/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372516-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:41,098 [    INFO] [244/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323736-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:42,859 [    INFO] [245/1197] sub-688426/sub-688426_ses-1309233681-acq-1309372510_ophys.nwb: OK
+2026-12-22 14:49:46,192 [    INFO] [246/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856920-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:46,908 [    INFO] [247/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856914-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:47,395 [    INFO] [248/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743197-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:48,776 [    INFO] [249/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856911-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:49:54,115 [    INFO] [250/1197] sub-688426/sub-688426_ses-1308232634-acq-1308323736_ophys.nwb: OK
+2026-12-22 14:49:57,883 [    INFO] [251/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856913_ophys.nwb: OK
+2026-12-22 14:49:58,995 [    INFO] [252/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743203-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:00,088 [    INFO] [253/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856917_ophys.nwb: OK
+2026-12-22 14:50:04,252 [    INFO] [254/1197] sub-688426/sub-688426_ses-1306568187-acq-1306743197_ophys.nwb: OK
+2026-12-22 14:50:05,538 [    INFO] [255/1197] sub-688426/sub-688426_ses-1307561774-acq-1307648571-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:05,769 [    INFO] [256/1197] sub-688426/sub-688426_ses-1307776947-acq-1307856916_ophys.nwb: OK
+2026-12-22 14:50:07,695 [    INFO] [257/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990953_ophys.nwb: 1 issue
+2026-12-22 14:50:10,878 [    INFO] [258/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952301-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:50:16,920 [    INFO] [259/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990952_ophys.nwb: 1 issue
+2026-12-22 14:50:18,728 [    INFO] [260/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952300_ophys.nwb: 1 issue
+2026-12-22 14:50:22,400 [    INFO] [261/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222080_ophys.nwb: 1 issue
+2026-12-22 14:50:23,334 [    INFO] [262/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990956_ophys.nwb: 1 issue
+2026-12-22 14:50:25,025 [    INFO] [263/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990949-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:26,463 [    INFO] [264/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222089_ophys.nwb: 1 issue
+2026-12-22 14:50:26,787 [    INFO] [265/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952309_ophys.nwb: 1 issue
+2026-12-22 14:50:32,845 [    INFO] [266/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053039_ophys.nwb: 1 issue
+2026-12-22 14:50:36,162 [    INFO] [267/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952298_ophys.nwb: 1 issue
+2026-12-22 14:50:38,303 [    INFO] [268/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990945_ophys.nwb: 1 issue
+2026-12-22 14:50:40,862 [    INFO] [269/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990945-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:41,311 [    INFO] [270/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771631-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:45,102 [    INFO] [271/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990946_ophys.nwb: 1 issue
+2026-12-22 14:50:45,152 [    INFO] [272/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771625_ophys.nwb: 1 issue
+2026-12-22 14:50:47,078 [    INFO] [273/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222081_ophys.nwb: 1 issue
+2026-12-22 14:50:50,654 [    INFO] [274/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053036-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:55,169 [    INFO] [275/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952304_ophys.nwb: 1 issue
+2026-12-22 14:50:57,954 [    INFO] [276/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771629-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:50:58,517 [    INFO] [277/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771626_ophys.nwb: 1 issue
+2026-12-22 14:51:01,191 [    INFO] [278/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222077-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:51:04,157 [    INFO] [279/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222089-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:51:04,659 [    INFO] [280/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053031-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:07,194 [    INFO] [281/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222077_ophys.nwb: 1 issue
+2026-12-22 14:51:09,502 [    INFO] [282/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771622-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:15,298 [    INFO] [283/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053037_ophys.nwb: 1 issue
+2026-12-22 14:51:15,500 [    INFO] [284/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990956-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:16,274 [    INFO] [285/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990943_ophys.nwb: 1 issue
+2026-12-22 14:51:18,418 [    INFO] [286/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952304-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:51:21,971 [    INFO] [287/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771625-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:22,655 [    INFO] [288/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952306-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:51:26,963 [    INFO] [289/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053043-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:27,080 [    INFO] [290/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771629_ophys.nwb: 1 issue
+2026-12-22 14:51:32,886 [    INFO] [291/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990950-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:33,906 [    INFO] [292/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771623-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:35,474 [    INFO] [293/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053033-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:37,445 [    INFO] [294/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952307-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:51:42,800 [    INFO] [295/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053039-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:44,247 [    INFO] [296/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053043_ophys.nwb: 1 issue
+2026-12-22 14:51:46,477 [    INFO] [297/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990949_ophys.nwb: 1 issue
+2026-12-22 14:51:48,412 [    INFO] [298/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771622_ophys.nwb: 1 issue
+2026-12-22 14:51:51,521 [    INFO] [299/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771626-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:51:52,051 [    INFO] [300/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990950_ophys.nwb: 1 issue
+2026-12-22 14:51:52,145 [    INFO] [301/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952301_ophys.nwb: 1 issue
+2026-12-22 14:51:52,862 [    INFO] [302/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990946-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:00,868 [    INFO] [303/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222084-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:04,651 [    INFO] [304/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053031_ophys.nwb: 1 issue
+2026-12-22 14:52:05,282 [    INFO] [305/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952307_ophys.nwb: 1 issue
+2026-12-22 14:52:07,742 [    INFO] [306/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222086-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:10,888 [    INFO] [307/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771628-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:11,773 [    INFO] [308/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222081-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:13,609 [    INFO] [309/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222086_ophys.nwb: 1 issue
+2026-12-22 14:52:13,617 [    INFO] [310/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771631_ophys.nwb: 1 issue
+2026-12-22 14:52:19,908 [    INFO] [311/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990952-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:20,379 [    INFO] [312/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222080-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:20,981 [    INFO] [313/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990943-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:26,080 [    INFO] [314/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222087-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:28,444 [    INFO] [315/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771620-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:30,394 [    INFO] [316/1197] sub-690567/sub-690567_ses-1311838234-acq-1311990953-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:30,952 [    INFO] [317/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053034-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:34,747 [    INFO] [318/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771628_ophys.nwb: 1 issue
+2026-12-22 14:52:39,687 [    INFO] [319/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952306_ophys.nwb: 1 issue
+2026-12-22 14:52:40,190 [    INFO] [320/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053033_ophys.nwb: 1 issue
+2026-12-22 14:52:42,685 [    INFO] [321/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222087_ophys.nwb: 1 issue
+2026-12-22 14:52:44,804 [    INFO] [322/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222084_ophys.nwb: 1 issue
+2026-12-22 14:52:46,280 [    INFO] [323/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053040-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:52:49,995 [    INFO] [324/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222083-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:51,343 [    INFO] [325/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053036_ophys.nwb: 1 issue
+2026-12-22 14:52:51,420 [    INFO] [326/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952303-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:58,875 [    INFO] [327/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952300-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:52:59,589 [    INFO] [328/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053040_ophys.nwb: 1 issue
+2026-12-22 14:53:02,565 [    INFO] [329/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053034_ophys.nwb: 1 issue
+2026-12-22 14:53:03,504 [    INFO] [330/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952303_ophys.nwb: 1 issue
+2026-12-22 14:53:04,553 [    INFO] [331/1197] sub-690567/sub-690567_ses-1310890222-acq-1311053037-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:08,256 [    INFO] [332/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952309-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:53:11,645 [    INFO] [333/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771623_ophys.nwb: 1 issue
+2026-12-22 14:53:12,353 [    INFO] [334/1197] sub-690567/sub-690567_ses-1310688787-acq-1310771620_ophys.nwb: 1 issue
+2026-12-22 14:53:18,960 [    INFO] [335/1197] sub-690567/sub-690567_ses-1309864499-acq-1309952298-raw-movies_ophys.nwb: 2 issues
+2026-12-22 14:53:20,248 [    INFO] [336/1197] sub-690567/sub-690567_ses-1310108019-acq-1310222083_ophys.nwb: 1 issue
+2026-12-22 14:53:21,609 [    INFO] [337/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408415_ophys.nwb: OK
+2026-12-22 14:53:21,985 [    INFO] [338/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637456_ophys.nwb: OK
+2026-12-22 14:53:22,785 [    INFO] [339/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122944_ophys.nwb: OK
+2026-12-22 14:53:25,341 [    INFO] [340/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155286_ophys.nwb: OK
+2026-12-22 14:53:30,667 [    INFO] [341/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408433-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:32,605 [    INFO] [342/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122931_ophys.nwb: OK
+2026-12-22 14:53:35,667 [    INFO] [343/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155274_ophys.nwb: OK
+2026-12-22 14:53:37,564 [    INFO] [344/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155272-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:39,960 [    INFO] [345/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408430_ophys.nwb: OK
+2026-12-22 14:53:41,203 [    INFO] [346/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896366_ophys.nwb: OK
+2026-12-22 14:53:41,510 [    INFO] [347/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637456-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:43,027 [    INFO] [348/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896359_ophys.nwb: OK
+2026-12-22 14:53:46,466 [    INFO] [349/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637448-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:49,420 [    INFO] [350/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155277_ophys.nwb: OK
+2026-12-22 14:53:53,116 [    INFO] [351/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965161-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:55,476 [    INFO] [352/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965154_ophys.nwb: OK
+2026-12-22 14:53:57,412 [    INFO] [353/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155284-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:57,639 [    INFO] [354/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122935-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:59,759 [    INFO] [355/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965157-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:53:59,952 [    INFO] [356/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155280-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:05,069 [    INFO] [357/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122935_ophys.nwb: OK
+2026-12-22 14:54:09,033 [    INFO] [358/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408433_ophys.nwb: OK
+2026-12-22 14:54:10,253 [    INFO] [359/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965160_ophys.nwb: OK
+2026-12-22 14:54:12,168 [    INFO] [360/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965163-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:15,197 [    INFO] [361/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896369-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:15,393 [    INFO] [362/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965155_ophys.nwb: OK
+2026-12-22 14:54:16,994 [    INFO] [363/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896362-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:17,644 [    INFO] [364/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122937-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:22,306 [    INFO] [365/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896366-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:26,495 [    INFO] [366/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637449-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:27,477 [    INFO] [367/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155280_ophys.nwb: OK
+2026-12-22 14:54:28,704 [    INFO] [368/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155286-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:32,573 [    INFO] [369/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155283-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:33,819 [    INFO] [370/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896371-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:34,743 [    INFO] [371/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965154-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:36,618 [    INFO] [372/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965152_ophys.nwb: OK
+2026-12-22 14:54:43,265 [    INFO] [373/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122948_ophys.nwb: OK
+2026-12-22 14:54:44,008 [    INFO] [374/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637446_ophys.nwb: OK
+2026-12-22 14:54:46,363 [    INFO] [375/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122941-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:54:48,198 [    INFO] [376/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408431_ophys.nwb: OK
+2026-12-22 14:54:49,628 [    INFO] [377/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637452_ophys.nwb: OK
+2026-12-22 14:54:52,846 [    INFO] [378/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408421_ophys.nwb: OK
+2026-12-22 14:54:52,884 [    INFO] [379/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155284_ophys.nwb: OK
+2026-12-22 14:54:53,303 [    INFO] [380/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408427-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:01,091 [    INFO] [381/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155275_ophys.nwb: OK
+2026-12-22 14:55:04,300 [    INFO] [382/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155283_ophys.nwb: OK
+2026-12-22 14:55:05,155 [    INFO] [383/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122925_ophys.nwb: OK
+2026-12-22 14:55:06,465 [    INFO] [384/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637446-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:06,773 [    INFO] [385/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896365-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:08,890 [    INFO] [386/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637454-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:10,990 [    INFO] [387/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637449_ophys.nwb: OK
+2026-12-22 14:55:11,917 [    INFO] [388/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122948-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:19,730 [    INFO] [389/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408421-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:21,145 [    INFO] [390/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155272_ophys.nwb: OK
+2026-12-22 14:55:21,440 [    INFO] [391/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637452-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:22,848 [    INFO] [392/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155275-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:24,800 [    INFO] [393/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408428-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:28,126 [    INFO] [394/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122941_ophys.nwb: OK
+2026-12-22 14:55:30,609 [    INFO] [395/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408428_ophys.nwb: OK
+2026-12-22 14:55:31,023 [    INFO] [396/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122925-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:37,942 [    INFO] [397/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408431-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:38,957 [    INFO] [398/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122931-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:39,986 [    INFO] [399/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965158_ophys.nwb: OK
+2026-12-22 14:55:40,531 [    INFO] [400/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965160-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:40,765 [    INFO] [401/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965152-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:45,871 [    INFO] [402/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122937_ophys.nwb: OK
+2026-12-22 14:55:47,044 [    INFO] [403/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408415-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:55:51,158 [    INFO] [404/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965163_ophys.nwb: OK
+2026-12-22 14:55:57,843 [    INFO] [405/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637459_ophys.nwb: OK
+2026-12-22 14:55:58,239 [    INFO] [406/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896369_ophys.nwb: OK
+2026-12-22 14:55:58,588 [    INFO] [407/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965161_ophys.nwb: OK
+2026-12-22 14:55:59,275 [    INFO] [408/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408430-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:00,561 [    INFO] [409/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896362_ophys.nwb: OK
+2026-12-22 14:56:02,790 [    INFO] [410/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155277-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:05,627 [    INFO] [411/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122928_ophys.nwb: OK
+2026-12-22 14:56:09,451 [    INFO] [412/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896359-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:15,388 [    INFO] [413/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965155-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:15,966 [    INFO] [414/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637457-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:17,103 [    INFO] [415/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896365_ophys.nwb: OK
+2026-12-22 14:56:19,693 [    INFO] [416/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122928-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:20,562 [    INFO] [417/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896371_ophys.nwb: OK
+2026-12-22 14:56:20,968 [    INFO] [418/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896363_ophys.nwb: OK
+2026-12-22 14:56:22,998 [    INFO] [419/1197] sub-680787/sub-680787_ses-1289031285-acq-1289155274-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:27,316 [    INFO] [420/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408422-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:33,409 [    INFO] [421/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637459-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:34,741 [    INFO] [422/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637454_ophys.nwb: OK
+2026-12-22 14:56:34,880 [    INFO] [423/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408427_ophys.nwb: OK
+2026-12-22 14:56:37,318 [    INFO] [424/1197] sub-680787/sub-680787_ses-1285842466-acq-1285965157_ophys.nwb: OK
+2026-12-22 14:56:38,640 [    INFO] [425/1197] sub-680787/sub-680787_ses-1287224221-acq-1287408422_ophys.nwb: OK
+2026-12-22 14:56:41,752 [    INFO] [426/1197] sub-680787/sub-680787_ses-1286974919-acq-1287122944-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:42,381 [    INFO] [427/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896368_ophys.nwb: OK
+2026-12-22 14:56:44,706 [    INFO] [428/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896368-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:50,378 [    INFO] [429/1197] sub-680787/sub-680787_ses-1287539392-acq-1287637448_ophys.nwb: OK
+2026-12-22 14:56:50,953 [    INFO] [430/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384858-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:52,779 [    INFO] [431/1197] sub-680787/sub-680787_ses-1286795723-acq-1286896363-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:55,950 [    INFO] [432/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721675_ophys.nwb: OK
+2026-12-22 14:56:56,175 [    INFO] [433/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721691_ophys.nwb: OK
+2026-12-22 14:56:58,644 [    INFO] [434/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751098-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:56:59,064 [    INFO] [435/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293070-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:01,595 [    INFO] [436/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721686_ophys.nwb: OK
+2026-12-22 14:57:07,282 [    INFO] [437/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721682-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:07,729 [    INFO] [438/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384866_ophys.nwb: OK
+2026-12-22 14:57:10,168 [    INFO] [439/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721686-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:12,859 [    INFO] [440/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384870_ophys.nwb: OK
+2026-12-22 14:57:13,454 [    INFO] [441/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751100-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:14,402 [    INFO] [442/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044673-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:17,625 [    INFO] [443/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388658_ophys.nwb: OK
+2026-12-22 14:57:18,454 [    INFO] [444/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293072-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:24,487 [    INFO] [445/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751095-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:26,331 [    INFO] [446/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388660-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:29,040 [    INFO] [447/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044664_ophys.nwb: OK
+2026-12-22 14:57:30,560 [    INFO] [448/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293076-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:33,134 [    INFO] [449/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195710-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:33,326 [    INFO] [450/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195712-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:37,940 [    INFO] [451/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195704_ophys.nwb: OK
+2026-12-22 14:57:38,924 [    INFO] [452/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195706_ophys.nwb: OK
+2026-12-22 14:57:42,433 [    INFO] [453/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044660-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:44,232 [    INFO] [454/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195707_ophys.nwb: OK
+2026-12-22 14:57:45,455 [    INFO] [455/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721678-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:47,974 [    INFO] [456/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721677-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:49,918 [    INFO] [457/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044678-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:50,682 [    INFO] [458/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044667-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:55,591 [    INFO] [459/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293073_ophys.nwb: OK
+2026-12-22 14:57:57,928 [    INFO] [460/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751100_ophys.nwb: OK
+2026-12-22 14:57:59,225 [    INFO] [461/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384864-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:57:59,884 [    INFO] [462/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721675-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:02,799 [    INFO] [463/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384860_ophys.nwb: OK
+2026-12-22 14:58:07,562 [    INFO] [464/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384863_ophys.nwb: OK
+2026-12-22 14:58:08,043 [    INFO] [465/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388654_ophys.nwb: OK
+2026-12-22 14:58:09,818 [    INFO] [466/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195715_ophys.nwb: OK
+2026-12-22 14:58:12,943 [    INFO] [467/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293073-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:18,282 [    INFO] [468/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751091-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:18,612 [    INFO] [469/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044678_ophys.nwb: OK
+2026-12-22 14:58:18,853 [    INFO] [470/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721691-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:19,148 [    INFO] [471/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388661_ophys.nwb: OK
+2026-12-22 14:58:24,852 [    INFO] [472/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195709-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:26,313 [    INFO] [473/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384863-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:26,937 [    INFO] [474/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751095_ophys.nwb: OK
+2026-12-22 14:58:31,270 [    INFO] [475/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293070_ophys.nwb: OK
+2026-12-22 14:58:34,487 [    INFO] [476/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384870-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:36,970 [    INFO] [477/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751101-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:37,191 [    INFO] [478/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044673_ophys.nwb: OK
+2026-12-22 14:58:39,133 [    INFO] [479/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388657_ophys.nwb: OK
+2026-12-22 14:58:42,483 [    INFO] [480/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721674-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:44,977 [    INFO] [481/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751097-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:46,106 [    INFO] [482/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388654-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:47,722 [    INFO] [483/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384867-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:58:52,945 [    INFO] [484/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293078_ophys.nwb: OK
+2026-12-22 14:58:54,558 [    INFO] [485/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751091_ophys.nwb: OK
+2026-12-22 14:58:56,033 [    INFO] [486/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195710_ophys.nwb: OK
+2026-12-22 14:58:59,109 [    INFO] [487/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751093_ophys.nwb: OK
+2026-12-22 14:58:59,426 [    INFO] [488/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721674_ophys.nwb: OK
+2026-12-22 14:59:02,780 [    INFO] [489/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044663_ophys.nwb: OK
+2026-12-22 14:59:04,847 [    INFO] [490/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388657-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:05,386 [    INFO] [491/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044666_ophys.nwb: OK
+2026-12-22 14:59:10,019 [    INFO] [492/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293075_ophys.nwb: OK
+2026-12-22 14:59:11,874 [    INFO] [493/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293072_ophys.nwb: OK
+2026-12-22 14:59:13,846 [    INFO] [494/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384861-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:15,854 [    INFO] [495/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721672-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:17,732 [    INFO] [496/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195709_ophys.nwb: OK
+2026-12-22 14:59:18,333 [    INFO] [497/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293081-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:24,644 [    INFO] [498/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751103_ophys.nwb: OK
+2026-12-22 14:59:24,803 [    INFO] [499/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195715-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:28,718 [    INFO] [500/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384867_ophys.nwb: OK
+2026-12-22 14:59:29,634 [    INFO] [501/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195713-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:30,376 [    INFO] [502/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721677_ophys.nwb: OK
+2026-12-22 14:59:33,195 [    INFO] [503/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384858_ophys.nwb: OK
+2026-12-22 14:59:36,400 [    INFO] [504/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388663-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:39,442 [    INFO] [505/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751101_ophys.nwb: OK
+2026-12-22 14:59:42,282 [    INFO] [506/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293078-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:42,378 [    INFO] [507/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384866-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:46,540 [    INFO] [508/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044664-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:46,772 [    INFO] [509/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751103-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:47,745 [    INFO] [510/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044671_ophys.nwb: OK
+2026-12-22 14:59:50,963 [    INFO] [511/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195707-raw-movies_ophys.nwb: 1 issue
+2026-12-22 14:59:53,217 [    INFO] [512/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293076_ophys.nwb: OK
+2026-12-22 14:59:55,182 [    INFO] [513/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293075-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:01,153 [    INFO] [514/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195704-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:02,149 [    INFO] [515/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388652_ophys.nwb: OK
+2026-12-22 15:00:02,727 [    INFO] [516/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384860-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:03,501 [    INFO] [517/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388661-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:07,083 [    INFO] [518/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384864_ophys.nwb: OK
+2026-12-22 15:00:08,468 [    INFO] [519/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195712_ophys.nwb: OK
+2026-12-22 15:00:11,260 [    INFO] [520/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195706-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:12,434 [    INFO] [521/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044660_ophys.nwb: OK
+2026-12-22 15:00:18,031 [    INFO] [522/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293079-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:18,472 [    INFO] [523/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721678_ophys.nwb: OK
+2026-12-22 15:00:20,965 [    INFO] [524/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044671-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:22,560 [    INFO] [525/1197] sub-677038/sub-677038_ses-1282117200-acq-1282195713_ophys.nwb: OK
+2026-12-22 15:00:24,024 [    INFO] [526/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388658-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:26,705 [    INFO] [527/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388663_ophys.nwb: OK
+2026-12-22 15:00:27,970 [    INFO] [528/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044667_ophys.nwb: OK
+2026-12-22 15:00:31,773 [    INFO] [529/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388655_ophys.nwb: OK
+2026-12-22 15:00:35,969 [    INFO] [530/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044666-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:36,502 [    INFO] [531/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388655-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:42,647 [    INFO] [532/1197] sub-677038/sub-677038_ses-1280089433-acq-1280384861_ophys.nwb: OK
+2026-12-22 15:00:42,747 [    INFO] [533/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751097_ophys.nwb: OK
+2026-12-22 15:00:43,576 [    INFO] [534/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751093-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:43,828 [    INFO] [535/1197] sub-677038/sub-677038_ses-1284580866-acq-1284751098_ophys.nwb: OK
+2026-12-22 15:00:47,186 [    INFO] [536/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721672_ophys.nwb: OK
+2026-12-22 15:00:48,433 [    INFO] [537/1197] sub-677038/sub-677038_ses-1282925933-acq-1283044663-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:00:54,135 [    INFO] [538/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293081_ophys.nwb: OK
+2026-12-22 15:00:54,586 [    INFO] [539/1197] sub-677038/sub-677038_ses-1285187250-acq-1285293079_ophys.nwb: OK
+2026-12-22 15:01:01,914 [    INFO] [540/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388652-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:02,452 [    INFO] [541/1197] sub-677038/sub-677038_ses-1283463390-acq-1283721682_ophys.nwb: OK
+2026-12-22 15:01:02,879 [    INFO] [542/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519623_ophys.nwb: OK
+2026-12-22 15:01:04,264 [    INFO] [543/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519623-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:04,432 [    INFO] [544/1197] sub-677038/sub-677038_ses-1282298838-acq-1282388660_ophys.nwb: OK
+2026-12-22 15:01:05,700 [    INFO] [545/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315683_ophys.nwb: 1 issue
+2026-12-22 15:01:09,024 [    INFO] [546/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315683-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:01:12,791 [    INFO] [547/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046778_ophys.nwb: OK
+2026-12-22 15:01:17,990 [    INFO] [548/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315689_ophys.nwb: 1 issue
+2026-12-22 15:01:21,622 [    INFO] [549/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859829-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:21,917 [    INFO] [550/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519631-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:22,486 [    INFO] [551/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859830-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:22,663 [    INFO] [552/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519634_ophys.nwb: OK
+2026-12-22 15:01:24,658 [    INFO] [553/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650795_ophys.nwb: OK
+2026-12-22 15:01:26,176 [    INFO] [554/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519632_ophys.nwb: OK
+2026-12-22 15:01:29,284 [    INFO] [555/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315686_ophys.nwb: 1 issue
+2026-12-22 15:01:37,280 [    INFO] [556/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650792-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:38,746 [    INFO] [557/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046781-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:40,208 [    INFO] [558/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315695_ophys.nwb: 1 issue
+2026-12-22 15:01:42,100 [    INFO] [559/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859839-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:43,612 [    INFO] [560/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046781_ophys.nwb: OK
+2026-12-22 15:01:43,691 [    INFO] [561/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650789-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:44,092 [    INFO] [562/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046775_ophys.nwb: OK
+2026-12-22 15:01:47,261 [    INFO] [563/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046793-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:55,062 [    INFO] [564/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046785-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:56,259 [    INFO] [565/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046788-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:01:57,036 [    INFO] [566/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046785_ophys.nwb: OK
+2026-12-22 15:02:01,542 [    INFO] [567/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519626-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:03,224 [    INFO] [568/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519632-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:03,389 [    INFO] [569/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650798-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:05,347 [    INFO] [570/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859827_ophys.nwb: OK
+2026-12-22 15:02:06,332 [    INFO] [571/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859839_ophys.nwb: OK
+2026-12-22 15:02:10,985 [    INFO] [572/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315695-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:02:12,721 [    INFO] [573/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519634-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:17,076 [    INFO] [574/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859830_ophys.nwb: OK
+2026-12-22 15:02:18,166 [    INFO] [575/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315692_ophys.nwb: 1 issue
+2026-12-22 15:02:20,129 [    INFO] [576/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315692-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:02:21,482 [    INFO] [577/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519629_ophys.nwb: OK
+2026-12-22 15:02:23,541 [    INFO] [578/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859833-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:24,819 [    INFO] [579/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519626_ophys.nwb: OK
+2026-12-22 15:02:28,212 [    INFO] [580/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315688-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:02:31,241 [    INFO] [581/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859829_ophys.nwb: OK
+2026-12-22 15:02:35,895 [    INFO] [582/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859832-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:36,850 [    INFO] [583/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859832_ophys.nwb: OK
+2026-12-22 15:02:38,784 [    INFO] [584/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650797_ophys.nwb: OK
+2026-12-22 15:02:40,847 [    INFO] [585/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519625-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:41,725 [    INFO] [586/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650798_ophys.nwb: OK
+2026-12-22 15:02:43,803 [    INFO] [587/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650791_ophys.nwb: OK
+2026-12-22 15:02:44,906 [    INFO] [588/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315688_ophys.nwb: 1 issue
+2026-12-22 15:02:48,783 [    INFO] [589/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046790_ophys.nwb: OK
+2026-12-22 15:02:55,093 [    INFO] [590/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859835-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:55,787 [    INFO] [591/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650794_ophys.nwb: OK
+2026-12-22 15:02:56,755 [    INFO] [592/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650795-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:02:58,106 [    INFO] [593/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315689-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:02:59,135 [    INFO] [594/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315685_ophys.nwb: 1 issue
+2026-12-22 15:02:59,154 [    INFO] [595/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650801_ophys.nwb: OK
+2026-12-22 15:03:00,343 [    INFO] [596/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046778-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:06,543 [    INFO] [597/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519628-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:13,938 [    INFO] [598/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315686-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:03:14,991 [    INFO] [599/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519631_ophys.nwb: OK
+2026-12-22 15:03:15,203 [    INFO] [600/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519625_ophys.nwb: OK
+2026-12-22 15:03:15,316 [    INFO] [601/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046790-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:17,400 [    INFO] [602/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519629-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:18,827 [    INFO] [603/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046793_ophys.nwb: OK
+2026-12-22 15:03:19,708 [    INFO] [604/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650789_ophys.nwb: OK
+2026-12-22 15:03:24,013 [    INFO] [605/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046783-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:31,116 [    INFO] [606/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046775-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:33,167 [    INFO] [607/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046783_ophys.nwb: OK
+2026-12-22 15:03:35,741 [    INFO] [608/1197] sub-688425/sub-688425_ses-1306855381-acq-1307046788_ophys.nwb: OK
+2026-12-22 15:03:35,781 [    INFO] [609/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859836_ophys.nwb: OK
+2026-12-22 15:03:36,153 [    INFO] [610/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650794-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:37,708 [    INFO] [611/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859827-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:39,983 [    INFO] [612/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650792_ophys.nwb: OK
+2026-12-22 15:03:41,410 [    INFO] [613/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650791-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:49,341 [    INFO] [614/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315685-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:03:52,357 [    INFO] [615/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859835_ophys.nwb: OK
+2026-12-22 15:03:52,704 [    INFO] [616/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315691-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:03:54,813 [    INFO] [617/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650801-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:55,600 [    INFO] [618/1197] sub-688425/sub-688425_ses-1307534620-acq-1307650797-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:56,647 [    INFO] [619/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859836-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:03:58,906 [    INFO] [620/1197] sub-688425/sub-688425_ses-1308195602-acq-1308315691_ophys.nwb: 1 issue
+2026-12-22 15:03:59,218 [    INFO] [621/1197] sub-688425/sub-688425_ses-1308420140-acq-1308519628_ophys.nwb: OK
+2026-12-22 15:04:08,209 [    INFO] [622/1197] sub-688425/sub-688425_ses-1307744301-acq-1307859833_ophys.nwb: OK
+2026-12-22 15:04:08,611 [    INFO] [623/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065673-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:10,102 [    INFO] [624/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377638-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:11,294 [    INFO] [625/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293541_ophys.nwb: OK
+2026-12-22 15:04:13,725 [    INFO] [626/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293547-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:14,307 [    INFO] [627/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348932_ophys.nwb: OK
+2026-12-22 15:04:16,698 [    INFO] [628/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293539_ophys.nwb: OK
+2026-12-22 15:04:19,401 [    INFO] [629/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677812_ophys.nwb: OK
+2026-12-22 15:04:25,357 [    INFO] [630/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065679-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:26,871 [    INFO] [631/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677814-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:28,867 [    INFO] [632/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377644_ophys.nwb: OK
+2026-12-22 15:04:30,414 [    INFO] [633/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377648_ophys.nwb: OK
+2026-12-22 15:04:34,634 [    INFO] [634/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677811-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:34,695 [    INFO] [635/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348941-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:34,898 [    INFO] [636/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925538-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:38,684 [    INFO] [637/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677809-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:41,961 [    INFO] [638/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065669-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:44,809 [    INFO] [639/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348938-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:45,581 [    INFO] [640/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377645_ophys.nwb: OK
+2026-12-22 15:04:47,547 [    INFO] [641/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677806-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:50,651 [    INFO] [642/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293539-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:52,722 [    INFO] [643/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348942_ophys.nwb: OK
+2026-12-22 15:04:54,350 [    INFO] [644/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377641_ophys.nwb: OK
+2026-12-22 15:04:55,624 [    INFO] [645/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377647-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:04:58,790 [    INFO] [646/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677812-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:00,821 [    INFO] [647/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348934-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:04,578 [    INFO] [648/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677804_ophys.nwb: OK
+2026-12-22 15:05:06,389 [    INFO] [649/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925539_ophys.nwb: OK
+2026-12-22 15:05:09,176 [    INFO] [650/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925545_ophys.nwb: OK
+2026-12-22 15:05:09,862 [    INFO] [651/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065682_ophys.nwb: OK
+2026-12-22 15:05:11,247 [    INFO] [652/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348939_ophys.nwb: OK
+2026-12-22 15:05:12,947 [    INFO] [653/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348934_ophys.nwb: OK
+2026-12-22 15:05:15,372 [    INFO] [654/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377645-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:19,658 [    INFO] [655/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677814_ophys.nwb: OK
+2026-12-22 15:05:21,450 [    INFO] [656/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377648-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:24,292 [    INFO] [657/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377644-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:24,677 [    INFO] [658/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065676-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:27,504 [    INFO] [659/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293535_ophys.nwb: OK
+2026-12-22 15:05:31,159 [    INFO] [660/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925541_ophys.nwb: OK
+2026-12-22 15:05:31,690 [    INFO] [661/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677803-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:35,209 [    INFO] [662/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677809_ophys.nwb: OK
+2026-12-22 15:05:37,002 [    INFO] [663/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925539-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:38,891 [    INFO] [664/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348938_ophys.nwb: OK
+2026-12-22 15:05:40,413 [    INFO] [665/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293544-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:43,972 [    INFO] [666/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065678-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:46,014 [    INFO] [667/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377642_ophys.nwb: OK
+2026-12-22 15:05:49,376 [    INFO] [668/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065676_ophys.nwb: OK
+2026-12-22 15:05:49,929 [    INFO] [669/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065678_ophys.nwb: OK
+2026-12-22 15:05:51,629 [    INFO] [670/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065672-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:54,474 [    INFO] [671/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377641-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:58,132 [    INFO] [672/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293535-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:05:58,335 [    INFO] [673/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377647_ophys.nwb: OK
+2026-12-22 15:06:03,079 [    INFO] [674/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065682-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:03,722 [    INFO] [675/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925551_ophys.nwb: OK
+2026-12-22 15:06:09,171 [    INFO] [676/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925541-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:09,319 [    INFO] [677/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377651_ophys.nwb: OK
+2026-12-22 15:06:09,908 [    INFO] [678/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293547_ophys.nwb: OK
+2026-12-22 15:06:10,169 [    INFO] [679/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293545-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:16,846 [    INFO] [680/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065673_ophys.nwb: OK
+2026-12-22 15:06:17,532 [    INFO] [681/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065669_ophys.nwb: OK
+2026-12-22 15:06:21,363 [    INFO] [682/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348935_ophys.nwb: OK
+2026-12-22 15:06:23,426 [    INFO] [683/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677806_ophys.nwb: OK
+2026-12-22 15:06:26,794 [    INFO] [684/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348942-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:27,828 [    INFO] [685/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065675_ophys.nwb: OK
+2026-12-22 15:06:28,307 [    INFO] [686/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348939-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:30,466 [    INFO] [687/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677803_ophys.nwb: OK
+2026-12-22 15:06:34,541 [    INFO] [688/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293537_ophys.nwb: OK
+2026-12-22 15:06:36,746 [    INFO] [689/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377638_ophys.nwb: OK
+2026-12-22 15:06:38,565 [    INFO] [690/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065679_ophys.nwb: OK
+2026-12-22 15:06:41,977 [    INFO] [691/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377651-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:43,355 [    INFO] [692/1197] sub-683238/sub-683238_ses-1290164314-acq-1290377642-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:44,843 [    INFO] [693/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925545-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:45,367 [    INFO] [694/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348944_ophys.nwb: OK
+2026-12-22 15:06:46,512 [    INFO] [695/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348932-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:50,940 [    INFO] [696/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293537-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:06:53,971 [    INFO] [697/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348941_ophys.nwb: OK
+2026-12-22 15:06:55,417 [    INFO] [698/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293542-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:01,897 [    INFO] [699/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677811_ophys.nwb: OK
+2026-12-22 15:07:03,951 [    INFO] [700/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065672_ophys.nwb: OK
+2026-12-22 15:07:03,985 [    INFO] [701/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925542_ophys.nwb: OK
+2026-12-22 15:07:04,001 [    INFO] [702/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925546-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:04,355 [    INFO] [703/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925546_ophys.nwb: OK
+2026-12-22 15:07:09,183 [    INFO] [704/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925536-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:11,879 [    INFO] [705/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925536_ophys.nwb: OK
+2026-12-22 15:07:14,027 [    INFO] [706/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293544_ophys.nwb: OK
+2026-12-22 15:07:20,156 [    INFO] [707/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925542-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:21,016 [    INFO] [708/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348935-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:22,510 [    INFO] [709/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293545_ophys.nwb: OK
+2026-12-22 15:07:23,235 [    INFO] [710/1197] sub-683238/sub-683238_ses-1292201855-acq-1292348944-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:23,718 [    INFO] [711/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925551-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:28,540 [    INFO] [712/1197] sub-683238/sub-683238_ses-1290764951-acq-1290925538_ophys.nwb: OK
+2026-12-22 15:07:30,506 [    INFO] [713/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293542_ophys.nwb: OK
+2026-12-22 15:07:31,808 [    INFO] [714/1197] sub-683238/sub-683238_ses-1289932426-acq-1290065675-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:38,662 [    INFO] [715/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677801-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:38,948 [    INFO] [716/1197] sub-683238/sub-683238_ses-1290478480-acq-1290677804-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:38,968 [    INFO] [717/1197] sub-683238/sub-683238_ses-1290993403-acq-1291293541-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:07:41,111 [    INFO] [718/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179939-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:07:41,817 [    INFO] [719/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179945_ophys.nwb: OK
+2026-12-22 15:07:45,049 [    INFO] [720/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179943-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:07:48,936 [    INFO] [721/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914859-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:07:51,112 [    INFO] [722/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822057_ophys.nwb: OK
+2026-12-22 15:07:55,431 [    INFO] [723/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370658_ophys.nwb: OK
+2026-12-22 15:07:57,096 [    INFO] [724/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590336-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:07:57,801 [    INFO] [725/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914852_ophys.nwb: OK
+2026-12-22 15:07:59,805 [    INFO] [726/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590336_ophys.nwb: OK
+2026-12-22 15:08:00,555 [    INFO] [727/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914860_ophys.nwb: OK
+2026-12-22 15:08:03,938 [    INFO] [728/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914850_ophys.nwb: OK
+2026-12-22 15:08:07,030 [    INFO] [729/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179936_ophys.nwb: OK
+2026-12-22 15:08:09,458 [    INFO] [730/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822054_ophys.nwb: OK
+2026-12-22 15:08:13,576 [    INFO] [731/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822051_ophys.nwb: OK
+2026-12-22 15:08:14,861 [    INFO] [732/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590335_ophys.nwb: OK
+2026-12-22 15:08:15,109 [    INFO] [733/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370657_ophys.nwb: OK
+2026-12-22 15:08:19,173 [    INFO] [734/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179940_ophys.nwb: OK
+2026-12-22 15:08:19,368 [    INFO] [735/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822054-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:20,449 [    INFO] [736/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179939_ophys.nwb: OK
+2026-12-22 15:08:24,300 [    INFO] [737/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370654_ophys.nwb: OK
+2026-12-22 15:08:28,368 [    INFO] [738/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179937-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:30,254 [    INFO] [739/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369058-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:08:34,099 [    INFO] [740/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370661_ophys.nwb: OK
+2026-12-22 15:08:35,281 [    INFO] [741/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822049_ophys.nwb: OK
+2026-12-22 15:08:36,523 [    INFO] [742/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369059_ophys.nwb: 1 issue
+2026-12-22 15:08:37,578 [    INFO] [743/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590333-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:38,373 [    INFO] [744/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179943_ophys.nwb: OK
+2026-12-22 15:08:42,182 [    INFO] [745/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370666-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:47,848 [    INFO] [746/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590333_ophys.nwb: OK
+2026-12-22 15:08:48,170 [    INFO] [747/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822056-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:52,638 [    INFO] [748/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179945-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:53,913 [    INFO] [749/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179937_ophys.nwb: OK
+2026-12-22 15:08:54,033 [    INFO] [750/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914852-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:55,215 [    INFO] [751/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590341-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:08:55,464 [    INFO] [752/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590341_ophys.nwb: OK
+2026-12-22 15:08:59,965 [    INFO] [753/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590335-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:04,888 [    INFO] [754/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590330-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:06,167 [    INFO] [755/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369053-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:09:10,715 [    INFO] [756/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369052_ophys.nwb: 1 issue
+2026-12-22 15:09:11,844 [    INFO] [757/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914853-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:13,114 [    INFO] [758/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179940-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:13,811 [    INFO] [759/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370660-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:14,572 [    INFO] [760/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914856_ophys.nwb: OK
+2026-12-22 15:09:18,025 [    INFO] [761/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179936-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:22,382 [    INFO] [762/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369052-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:09:22,970 [    INFO] [763/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370661-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:27,608 [    INFO] [764/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369056_ophys.nwb: 1 issue
+2026-12-22 15:09:27,869 [    INFO] [765/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590330_ophys.nwb: OK
+2026-12-22 15:09:28,872 [    INFO] [766/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369055-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:09:31,309 [    INFO] [767/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369050-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:09:33,864 [    INFO] [768/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822059-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:38,681 [    INFO] [769/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822047_ophys.nwb: OK
+2026-12-22 15:09:39,543 [    INFO] [770/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369061_ophys.nwb: 1 issue
+2026-12-22 15:09:40,566 [    INFO] [771/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179934-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:45,624 [    INFO] [772/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914853_ophys.nwb: OK
+2026-12-22 15:09:46,219 [    INFO] [773/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370654-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:46,692 [    INFO] [774/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369050_ophys.nwb: 1 issue
+2026-12-22 15:09:46,966 [    INFO] [775/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369058_ophys.nwb: 1 issue
+2026-12-22 15:09:52,080 [    INFO] [776/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590332-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:56,399 [    INFO] [777/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370664-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:09:57,823 [    INFO] [778/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590338_ophys.nwb: OK
+2026-12-22 15:09:58,863 [    INFO] [779/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914859_ophys.nwb: OK
+2026-12-22 15:10:03,381 [    INFO] [780/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370663-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:03,411 [    INFO] [781/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590339-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:03,720 [    INFO] [782/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369061-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:10:05,648 [    INFO] [783/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590339_ophys.nwb: OK
+2026-12-22 15:10:11,195 [    INFO] [784/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822053-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:13,593 [    INFO] [785/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179942-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:16,435 [    INFO] [786/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914863_ophys.nwb: OK
+2026-12-22 15:10:17,227 [    INFO] [787/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914863-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:21,053 [    INFO] [788/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822053_ophys.nwb: OK
+2026-12-22 15:10:22,485 [    INFO] [789/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370664_ophys.nwb: OK
+2026-12-22 15:10:23,377 [    INFO] [790/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914860-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:23,837 [    INFO] [791/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822049-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:30,721 [    INFO] [792/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822056_ophys.nwb: OK
+2026-12-22 15:10:32,428 [    INFO] [793/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822051-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:34,709 [    INFO] [794/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179942_ophys.nwb: OK
+2026-12-22 15:10:36,322 [    INFO] [795/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590332_ophys.nwb: OK
+2026-12-22 15:10:36,707 [    INFO] [796/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369059-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:10:41,836 [    INFO] [797/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914850-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:43,066 [    INFO] [798/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822047-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:44,437 [    INFO] [799/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822059_ophys.nwb: OK
+2026-12-22 15:10:47,183 [    INFO] [800/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369055_ophys.nwb: 1 issue
+2026-12-22 15:10:49,907 [    INFO] [801/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370657-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:51,667 [    INFO] [802/1197] sub-684475/sub-684475_ses-1292488745-acq-1292590338-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:10:53,225 [    INFO] [803/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369056-raw-movies_ophys.nwb: 4 issues
+2026-12-22 15:10:54,159 [    INFO] [804/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370666_ophys.nwb: OK
+2026-12-22 15:11:00,635 [    INFO] [805/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914855-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:11:00,819 [    INFO] [806/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370658-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:11:02,139 [    INFO] [807/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914856-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:11:05,022 [    INFO] [808/1197] sub-684475/sub-684475_ses-1294084428-acq-1294179934_ophys.nwb: OK
+2026-12-22 15:11:06,474 [    INFO] [809/1197] sub-684475/sub-684475_ses-1293292416-acq-1293369053_ophys.nwb: 1 issue
+2026-12-22 15:11:09,849 [    INFO] [810/1197] sub-684475/sub-684475_ses-1292683599-acq-1292822057-raw-movies_ophys.nwb: 2 issues
+2026-12-22 15:11:11,483 [    INFO] [811/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370660_ophys.nwb: OK
+2026-12-22 15:11:12,739 [    INFO] [812/1197] sub-684475/sub-684475_ses-1293785946-acq-1293914855_ophys.nwb: OK
+2026-12-22 15:11:18,090 [    INFO] [813/1197] sub-684475/sub-684475_ses-1294259213-acq-1294370663_ophys.nwb: OK
+2026-12-22 15:11:18,416 [    INFO] [814/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096627_ophys.nwb: OK
+2026-12-22 15:11:19,072 [    INFO] [815/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096636-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:24,215 [    INFO] [816/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483526_ophys.nwb: OK
+2026-12-22 15:11:25,127 [    INFO] [817/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903097-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:29,539 [    INFO] [818/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483516-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:30,793 [    INFO] [819/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110368_ophys.nwb: OK
+2026-12-22 15:11:31,697 [    INFO] [820/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483518_ophys.nwb: OK
+2026-12-22 15:11:34,574 [    INFO] [821/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223375-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:36,599 [    INFO] [822/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223377-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:36,965 [    INFO] [823/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096625_ophys.nwb: OK
+2026-12-22 15:11:42,741 [    INFO] [824/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096630_ophys.nwb: OK
+2026-12-22 15:11:45,890 [    INFO] [825/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789154_ophys.nwb: OK
+2026-12-22 15:11:48,432 [    INFO] [826/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110368-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:48,448 [    INFO] [827/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096634-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:49,485 [    INFO] [828/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903088-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:51,861 [    INFO] [829/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789162-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:11:56,737 [    INFO] [830/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789162_ophys.nwb: OK
+2026-12-22 15:11:57,072 [    INFO] [831/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110363_ophys.nwb: OK
+2026-12-22 15:12:02,224 [    INFO] [832/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903096_ophys.nwb: OK
+2026-12-22 15:12:03,358 [    INFO] [833/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789151-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:05,138 [    INFO] [834/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096633-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:05,862 [    INFO] [835/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110641-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:07,933 [    INFO] [836/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096628-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:08,557 [    INFO] [837/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110644_ophys.nwb: OK
+2026-12-22 15:12:15,276 [    INFO] [838/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223383_ophys.nwb: OK
+2026-12-22 15:12:15,917 [    INFO] [839/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903093_ophys.nwb: OK
+2026-12-22 15:12:19,986 [    INFO] [840/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483516_ophys.nwb: OK
+2026-12-22 15:12:20,066 [    INFO] [841/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096628_ophys.nwb: OK
+2026-12-22 15:12:22,059 [    INFO] [842/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223377_ophys.nwb: OK
+2026-12-22 15:12:24,367 [    INFO] [843/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223380-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:25,074 [    INFO] [844/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110640_ophys.nwb: OK
+2026-12-22 15:12:25,500 [    INFO] [845/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223378_ophys.nwb: OK
+2026-12-22 15:12:35,068 [    INFO] [846/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560138_ophys.nwb: OK
+2026-12-22 15:12:35,607 [    INFO] [847/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903094_ophys.nwb: OK
+2026-12-22 15:12:37,095 [    INFO] [848/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483528-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:40,618 [    INFO] [849/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110362_ophys.nwb: OK
+2026-12-22 15:12:41,166 [    INFO] [850/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110646_ophys.nwb: OK
+2026-12-22 15:12:41,881 [    INFO] [851/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110636-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:45,354 [    INFO] [852/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110636_ophys.nwb: OK
+2026-12-22 15:12:45,772 [    INFO] [853/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096631_ophys.nwb: OK
+2026-12-22 15:12:53,044 [    INFO] [854/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483522-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:12:54,448 [    INFO] [855/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903091_ophys.nwb: OK
+2026-12-22 15:12:55,699 [    INFO] [856/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483525_ophys.nwb: OK
+2026-12-22 15:13:00,808 [    INFO] [857/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110366_ophys.nwb: OK
+2026-12-22 15:13:00,955 [    INFO] [858/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560137-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:01,278 [    INFO] [859/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903088_ophys.nwb: OK
+2026-12-22 15:13:01,911 [    INFO] [860/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483522_ophys.nwb: OK
+2026-12-22 15:13:04,446 [    INFO] [861/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789153-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:11,049 [    INFO] [862/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110646-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:13,493 [    INFO] [863/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789156_ophys.nwb: OK
+2026-12-22 15:13:16,210 [    INFO] [864/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110360_ophys.nwb: OK
+2026-12-22 15:13:19,307 [    INFO] [865/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560135-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:20,324 [    INFO] [866/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223378-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:20,327 [    INFO] [867/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560140-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:20,614 [    INFO] [868/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096634_ophys.nwb: OK
+2026-12-22 15:13:22,031 [    INFO] [869/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789159_ophys.nwb: OK
+2026-12-22 15:13:28,335 [    INFO] [870/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110359-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:28,583 [    INFO] [871/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223383-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:35,904 [    INFO] [872/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560143_ophys.nwb: OK
+2026-12-22 15:13:39,355 [    INFO] [873/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223372-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:39,830 [    INFO] [874/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560140_ophys.nwb: OK
+2026-12-22 15:13:40,362 [    INFO] [875/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223374-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:40,617 [    INFO] [876/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223372_ophys.nwb: OK
+2026-12-22 15:13:41,753 [    INFO] [877/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789153_ophys.nwb: OK
+2026-12-22 15:13:46,965 [    INFO] [878/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110632-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:49,632 [    INFO] [879/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789160_ophys.nwb: OK
+2026-12-22 15:13:51,754 [    INFO] [880/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096625-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:13:57,778 [    INFO] [881/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223374_ophys.nwb: OK
+2026-12-22 15:13:58,664 [    INFO] [882/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903090_ophys.nwb: OK
+2026-12-22 15:13:59,654 [    INFO] [883/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223381-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:00,296 [    INFO] [884/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560138-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:01,094 [    INFO] [885/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110640-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:04,941 [    INFO] [886/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903096-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:07,403 [    INFO] [887/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903091-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:10,747 [    INFO] [888/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110359_ophys.nwb: OK
+2026-12-22 15:14:15,886 [    INFO] [889/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903094-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:15,923 [    INFO] [890/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110362-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:17,601 [    INFO] [891/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483519-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:17,784 [    INFO] [892/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110641_ophys.nwb: OK
+2026-12-22 15:14:20,142 [    INFO] [893/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110357_ophys.nwb: OK
+2026-12-22 15:14:22,096 [    INFO] [894/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223375_ophys.nwb: OK
+2026-12-22 15:14:25,677 [    INFO] [895/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110632_ophys.nwb: OK
+2026-12-22 15:14:29,906 [    INFO] [896/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789159-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:33,952 [    INFO] [897/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110635-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:34,188 [    INFO] [898/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789154-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:35,352 [    INFO] [899/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110366-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:35,788 [    INFO] [900/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903090-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:38,108 [    INFO] [901/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483519_ophys.nwb: OK
+2026-12-22 15:14:39,479 [    INFO] [902/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223380_ophys.nwb: OK
+2026-12-22 15:14:44,098 [    INFO] [903/1197] sub-703102/sub-703102_ses-1329110536-acq-1329223381_ophys.nwb: OK
+2026-12-22 15:14:50,496 [    INFO] [904/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560141-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:52,827 [    INFO] [905/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483523_ophys.nwb: OK
+2026-12-22 15:14:53,823 [    INFO] [906/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789157-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:54,250 [    INFO] [907/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110360-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:54,699 [    INFO] [908/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483526-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:14:55,198 [    INFO] [909/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110643_ophys.nwb: OK
+2026-12-22 15:14:58,521 [    INFO] [910/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483528_ophys.nwb: OK
+2026-12-22 15:15:03,287 [    INFO] [911/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110635_ophys.nwb: OK
+2026-12-22 15:15:09,563 [    INFO] [912/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789157_ophys.nwb: OK
+2026-12-22 15:15:10,774 [    INFO] [913/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110363-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:12,048 [    INFO] [914/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110643-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:14,704 [    INFO] [915/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110365_ophys.nwb: OK
+2026-12-22 15:15:15,252 [    INFO] [916/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560144_ophys.nwb: OK
+2026-12-22 15:15:16,075 [    INFO] [917/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789151_ophys.nwb: OK
+2026-12-22 15:15:18,376 [    INFO] [918/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560146_ophys.nwb: OK
+2026-12-22 15:15:21,924 [    INFO] [919/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560135_ophys.nwb: OK
+2026-12-22 15:15:28,626 [    INFO] [920/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560146-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:28,991 [    INFO] [921/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096630-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:29,234 [    INFO] [922/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903099-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:33,140 [    INFO] [923/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483525-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:34,480 [    INFO] [924/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110357-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:35,082 [    INFO] [925/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560141_ophys.nwb: OK
+2026-12-22 15:15:37,957 [    INFO] [926/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903097_ophys.nwb: OK
+2026-12-22 15:15:38,756 [    INFO] [927/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096633_ophys.nwb: OK
+2026-12-22 15:15:46,512 [    INFO] [928/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096627-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:47,785 [    INFO] [929/1197] sub-703102/sub-703102_ses-1327919456-acq-1328110644-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:50,396 [    INFO] [930/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560137_ophys.nwb: OK
+2026-12-22 15:15:50,952 [    INFO] [931/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483518-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:51,249 [    INFO] [932/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560143-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:53,572 [    INFO] [933/1197] sub-703102/sub-703102_ses-1326475009-acq-1326560144-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:54,710 [    INFO] [934/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096631-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:15:56,485 [    INFO] [935/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789160-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:04,584 [    INFO] [936/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903093-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:05,730 [    INFO] [937/1197] sub-703102/sub-703102_ses-1326010455-acq-1326110365-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:06,944 [    INFO] [938/1197] sub-703102/sub-703102_ses-1329359032-acq-1329483523-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:08,765 [    INFO] [939/1197] sub-703102/sub-703102_ses-1327686864-acq-1327789156-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:09,880 [    INFO] [940/1197] sub-703102/sub-703102_ses-1327386124-acq-1327903099_ophys.nwb: OK
+2026-12-22 15:16:10,706 [    INFO] [941/1197] sub-703102/sub-703102_ses-1325001064-acq-1325096636_ophys.nwb: OK
+2026-12-22 15:16:11,818 [    INFO] [942/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347129-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:14,562 [    INFO] [943/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561978-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:21,268 [    INFO] [944/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566532-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:23,706 [    INFO] [945/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093999-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:25,444 [    INFO] [946/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347125-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:27,252 [    INFO] [947/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347128_ophys.nwb: OK
+2026-12-22 15:16:28,081 [    INFO] [948/1197] sub-695164/sub-695164_ses-1316996182-acq-1317094002-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:28,287 [    INFO] [949/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844517-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:29,270 [    INFO] [950/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347129_ophys.nwb: OK
+2026-12-22 15:16:31,634 [    INFO] [951/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347126-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:40,267 [    INFO] [952/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093996_ophys.nwb: OK
+2026-12-22 15:16:42,675 [    INFO] [953/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347123_ophys.nwb: OK
+2026-12-22 15:16:43,520 [    INFO] [954/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093996-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:44,378 [    INFO] [955/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566538-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:44,926 [    INFO] [956/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561972-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:46,197 [    INFO] [957/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566530-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:47,911 [    INFO] [958/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347122-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:16:50,488 [    INFO] [959/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561973_ophys.nwb: OK
+2026-12-22 15:16:56,347 [    INFO] [960/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844524-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:00,488 [    INFO] [961/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844512_ophys.nwb: OK
+2026-12-22 15:17:01,359 [    INFO] [962/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844524_ophys.nwb: OK
+2026-12-22 15:17:02,474 [    INFO] [963/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566539_ophys.nwb: OK
+2026-12-22 15:17:02,756 [    INFO] [964/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844512-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:02,812 [    INFO] [965/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347128-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:06,083 [    INFO] [966/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093993-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:07,991 [    INFO] [967/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566535_ophys.nwb: OK
+2026-12-22 15:17:13,983 [    INFO] [968/1197] sub-695164/sub-695164_ses-1316996182-acq-1317094000-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:17,890 [    INFO] [969/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093990-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:19,121 [    INFO] [970/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844509_ophys.nwb: OK
+2026-12-22 15:17:19,698 [    INFO] [971/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561967_ophys.nwb: 1 issue
+2026-12-22 15:17:20,007 [    INFO] [972/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566530_ophys.nwb: OK
+2026-12-22 15:17:22,178 [    INFO] [973/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347119_ophys.nwb: OK
+2026-12-22 15:17:24,113 [    INFO] [974/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844521_ophys.nwb: OK
+2026-12-22 15:17:25,291 [    INFO] [975/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844511_ophys.nwb: OK
+2026-12-22 15:17:33,257 [    INFO] [976/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347131_ophys.nwb: OK
+2026-12-22 15:17:36,226 [    INFO] [977/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566538_ophys.nwb: OK
+2026-12-22 15:17:36,363 [    INFO] [978/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844509-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:40,065 [    INFO] [979/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561978_ophys.nwb: OK
+2026-12-22 15:17:40,559 [    INFO] [980/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844522_ophys.nwb: OK
+2026-12-22 15:17:41,529 [    INFO] [981/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561970_ophys.nwb: OK
+2026-12-22 15:17:44,344 [    INFO] [982/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561970-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:44,558 [    INFO] [983/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347126_ophys.nwb: OK
+2026-12-22 15:17:51,339 [    INFO] [984/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561976-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:53,591 [    INFO] [985/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561969-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:55,596 [    INFO] [986/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347119-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:17:58,914 [    INFO] [987/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561972_ophys.nwb: OK
+2026-12-22 15:17:59,703 [    INFO] [988/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566532_ophys.nwb: OK
+2026-12-22 15:18:00,225 [    INFO] [989/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093993_ophys.nwb: OK
+2026-12-22 15:18:02,588 [    INFO] [990/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844517_ophys.nwb: OK
+2026-12-22 15:18:03,804 [    INFO] [991/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347131-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:11,048 [    INFO] [992/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093990_ophys.nwb: OK
+2026-12-22 15:18:11,832 [    INFO] [993/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566533_ophys.nwb: OK
+2026-12-22 15:18:14,818 [    INFO] [994/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561975_ophys.nwb: OK
+2026-12-22 15:18:17,896 [    INFO] [995/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844511-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:19,497 [    INFO] [996/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566536-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:19,781 [    INFO] [997/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093992_ophys.nwb: OK
+2026-12-22 15:18:20,235 [    INFO] [998/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093997_ophys.nwb: OK
+2026-12-22 15:18:23,123 [    INFO] [999/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347125_ophys.nwb: OK
+2026-12-22 15:18:26,532 [    INFO] [1000/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561967-raw-movies_ophys.nwb: 3 issues
+2026-12-22 15:18:28,150 [    INFO] [1001/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093997-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:32,316 [    INFO] [1002/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561975-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:33,831 [    INFO] [1003/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566539-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:36,635 [    INFO] [1004/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566533-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:38,474 [    INFO] [1005/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093992-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:39,534 [    INFO] [1006/1197] sub-695164/sub-695164_ses-1316996182-acq-1317094002_ophys.nwb: OK
+2026-12-22 15:18:40,863 [    INFO] [1007/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347123-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:43,282 [    INFO] [1008/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566536_ophys.nwb: OK
+2026-12-22 15:18:44,638 [    INFO] [1009/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566535-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:49,618 [    INFO] [1010/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561973-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:50,327 [    INFO] [1011/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566541_ophys.nwb: OK
+2026-12-22 15:18:53,495 [    INFO] [1012/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844521-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:55,025 [    INFO] [1013/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844522-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:18:56,486 [    INFO] [1014/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844515_ophys.nwb: OK
+2026-12-22 15:19:00,256 [    INFO] [1015/1197] sub-695164/sub-695164_ses-1317464837-acq-1317566541-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:01,421 [    INFO] [1016/1197] sub-695164/sub-695164_ses-1317208685-acq-1317347122_ophys.nwb: OK
+2026-12-22 15:19:04,681 [    INFO] [1017/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561969_ophys.nwb: OK
+2026-12-22 15:19:07,661 [    INFO] [1018/1197] sub-695164/sub-695164_ses-1315689466-acq-1315844515-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:09,356 [    INFO] [1019/1197] sub-695164/sub-695164_ses-1316996182-acq-1317093999_ophys.nwb: OK
+2026-12-22 15:19:12,027 [    INFO] [1020/1197] sub-695164/sub-695164_ses-1316419408-acq-1316561976_ophys.nwb: OK
+2026-12-22 15:19:13,986 [    INFO] [1021/1197] sub-695164/sub-695164_ses-1316996182-acq-1317094000_ophys.nwb: OK
+2026-12-22 15:19:16,300 [    INFO] [1022/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116251_ophys.nwb: 1 issue
+2026-12-22 15:19:16,983 [    INFO] [1023/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574086-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:18,749 [    INFO] [1024/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882057-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:22,823 [    INFO] [1025/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621373_ophys.nwb: OK
+2026-12-22 15:19:26,489 [    INFO] [1026/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621382-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:28,765 [    INFO] [1027/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621382_ophys.nwb: 1 issue
+2026-12-22 15:19:30,241 [    INFO] [1028/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832516_ophys.nwb: 1 issue
+2026-12-22 15:19:33,000 [    INFO] [1029/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574091_ophys.nwb: 1 issue
+2026-12-22 15:19:33,631 [    INFO] [1030/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832526-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:34,272 [    INFO] [1031/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621371-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:34,799 [    INFO] [1032/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574087-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:42,872 [    INFO] [1033/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882058_ophys.nwb: OK
+2026-12-22 15:19:46,316 [    INFO] [1034/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621373-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:46,565 [    INFO] [1035/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882054_ophys.nwb: 1 issue
+2026-12-22 15:19:48,336 [    INFO] [1036/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882060_ophys.nwb: OK
+2026-12-22 15:19:49,683 [    INFO] [1037/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832519-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:50,814 [    INFO] [1038/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832521-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:19:53,361 [    INFO] [1039/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574090_ophys.nwb: 1 issue
+2026-12-22 15:19:53,783 [    INFO] [1040/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574083_ophys.nwb: 1 issue
+2026-12-22 15:20:00,410 [    INFO] [1041/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110936-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:05,088 [    INFO] [1042/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110940-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:06,180 [    INFO] [1043/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574093_ophys.nwb: 1 issue
+2026-12-22 15:20:06,527 [    INFO] [1044/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116248-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:07,247 [    INFO] [1045/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574084_ophys.nwb: 1 issue
+2026-12-22 15:20:09,349 [    INFO] [1046/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116253_ophys.nwb: 1 issue
+2026-12-22 15:20:11,747 [    INFO] [1047/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116251-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:13,246 [    INFO] [1048/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621380-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:20,265 [    INFO] [1049/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882057_ophys.nwb: OK
+2026-12-22 15:20:23,899 [    INFO] [1050/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110945-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:24,510 [    INFO] [1051/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110939_ophys.nwb: OK
+2026-12-22 15:20:25,064 [    INFO] [1052/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110942_ophys.nwb: OK
+2026-12-22 15:20:26,421 [    INFO] [1053/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882054-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:27,721 [    INFO] [1054/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110934_ophys.nwb: 1 issue
+2026-12-22 15:20:28,437 [    INFO] [1055/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832524-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:30,620 [    INFO] [1056/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832516-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:38,415 [    INFO] [1057/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882060-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:42,616 [    INFO] [1058/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832523-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:42,681 [    INFO] [1059/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621376-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:43,917 [    INFO] [1060/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116253-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:44,421 [    INFO] [1061/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882063_ophys.nwb: OK
+2026-12-22 15:20:44,978 [    INFO] [1062/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574091-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:20:45,148 [    INFO] [1063/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621371_ophys.nwb: OK
+2026-12-22 15:20:50,875 [    INFO] [1064/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882067_ophys.nwb: 1 issue
+2026-12-22 15:20:55,866 [    INFO] [1065/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832517-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:00,940 [    INFO] [1066/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110943-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:02,511 [    INFO] [1067/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574090-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:02,828 [    INFO] [1068/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110937_ophys.nwb: 1 issue
+2026-12-22 15:21:05,970 [    INFO] [1069/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116260_ophys.nwb: OK
+2026-12-22 15:21:06,317 [    INFO] [1070/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621376_ophys.nwb: OK
+2026-12-22 15:21:06,830 [    INFO] [1071/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110939-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:08,877 [    INFO] [1072/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832514-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:13,470 [    INFO] [1073/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882061-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:19,588 [    INFO] [1074/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882058-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:20,644 [    INFO] [1075/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110945_ophys.nwb: OK
+2026-12-22 15:21:21,756 [    INFO] [1076/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110934-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:26,180 [    INFO] [1077/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116260-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:26,363 [    INFO] [1078/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882063-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:26,664 [    INFO] [1079/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832519_ophys.nwb: 1 issue
+2026-12-22 15:21:28,046 [    INFO] [1080/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110943_ophys.nwb: OK
+2026-12-22 15:21:30,812 [    INFO] [1081/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574081-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:39,555 [    INFO] [1082/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621379-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:39,766 [    INFO] [1083/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621374_ophys.nwb: OK
+2026-12-22 15:21:40,611 [    INFO] [1084/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116257_ophys.nwb: 1 issue
+2026-12-22 15:21:45,286 [    INFO] [1085/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832524_ophys.nwb: OK
+2026-12-22 15:21:45,671 [    INFO] [1086/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116258-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:46,789 [    INFO] [1087/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621374-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:49,226 [    INFO] [1088/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110942-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:21:49,484 [    INFO] [1089/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110936_ophys.nwb: 1 issue
+2026-12-22 15:21:57,786 [    INFO] [1090/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621380_ophys.nwb: OK
+2026-12-22 15:21:58,894 [    INFO] [1091/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574081_ophys.nwb: 1 issue
+2026-12-22 15:22:00,574 [    INFO] [1092/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621377_ophys.nwb: OK
+2026-12-22 15:22:04,453 [    INFO] [1093/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110940_ophys.nwb: OK
+2026-12-22 15:22:05,410 [    INFO] [1094/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116248_ophys.nwb: 1 issue
+2026-12-22 15:22:07,541 [    INFO] [1095/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882065-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:09,357 [    INFO] [1096/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832523_ophys.nwb: OK
+2026-12-22 15:22:09,687 [    INFO] [1097/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621379_ophys.nwb: OK
+2026-12-22 15:22:17,027 [    INFO] [1098/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882061_ophys.nwb: OK
+2026-12-22 15:22:17,396 [    INFO] [1099/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882067-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:18,373 [    INFO] [1100/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832517_ophys.nwb: 1 issue
+2026-12-22 15:22:21,678 [    INFO] [1101/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574093-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:24,340 [    INFO] [1102/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574086_ophys.nwb: 1 issue
+2026-12-22 15:22:25,595 [    INFO] [1103/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116258_ophys.nwb: OK
+2026-12-22 15:22:27,204 [    INFO] [1104/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116254-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:31,431 [    INFO] [1105/1197] sub-687158/sub-687158_ses-1301641891-acq-1301882065_ophys.nwb: 1 issue
+2026-12-22 15:22:36,659 [    INFO] [1106/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574087_ophys.nwb: 1 issue
+2026-12-22 15:22:37,276 [    INFO] [1107/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832514_ophys.nwb: 1 issue
+2026-12-22 15:22:38,030 [    INFO] [1108/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832521_ophys.nwb: 1 issue
+2026-12-22 15:22:39,191 [    INFO] [1109/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116257-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:43,206 [    INFO] [1110/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116250_ophys.nwb: 1 issue
+2026-12-22 15:22:44,100 [    INFO] [1111/1197] sub-687158/sub-687158_ses-1302470765-acq-1302621377-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:44,400 [    INFO] [1112/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574084-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:50,719 [    INFO] [1113/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116254_ophys.nwb: 1 issue
+2026-12-22 15:22:53,424 [    INFO] [1114/1197] sub-687158/sub-687158_ses-1302952543-acq-1303116250-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:55,447 [    INFO] [1115/1197] sub-687158/sub-687158_ses-1301397478-acq-1301574083-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:22:55,577 [    INFO] [1116/1197] sub-687158/sub-687158_ses-1302693790-acq-1302832526_ophys.nwb: OK
+2026-12-22 15:22:57,188 [    INFO] [1117/1197] sub-687158/sub-687158_ses-1301946428-acq-1302110937-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:02,986 [    INFO] [1118/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884507-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:03,224 [    INFO] [1119/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884504-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:03,249 [    INFO] [1120/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884510_ophys.nwb: OK
+2026-12-22 15:23:08,160 [    INFO] [1121/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825963_ophys.nwb: OK
+2026-12-22 15:23:11,196 [    INFO] [1122/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884514-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:12,737 [    INFO] [1123/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884508-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:13,907 [    INFO] [1124/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884504_ophys.nwb: OK
+2026-12-22 15:23:14,642 [    INFO] [1125/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598885_ophys.nwb: OK
+2026-12-22 15:23:20,694 [    INFO] [1126/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887008-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:21,984 [    INFO] [1127/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825969_ophys.nwb: OK
+2026-12-22 15:23:22,784 [    INFO] [1128/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887019_ophys.nwb: OK
+2026-12-22 15:23:27,440 [    INFO] [1129/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825975_ophys.nwb: OK
+2026-12-22 15:23:30,364 [    INFO] [1130/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825975-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:30,398 [    INFO] [1131/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825968_ophys.nwb: OK
+2026-12-22 15:23:31,389 [    INFO] [1132/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887021-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:33,415 [    INFO] [1133/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887014_ophys.nwb: OK
+2026-12-22 15:23:38,916 [    INFO] [1134/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825973_ophys.nwb: OK
+2026-12-22 15:23:41,375 [    INFO] [1135/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887010-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:42,291 [    INFO] [1136/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884502_ophys.nwb: OK
+2026-12-22 15:23:45,254 [    INFO] [1137/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825965-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:46,107 [    INFO] [1138/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144129_ophys.nwb: OK
+2026-12-22 15:23:48,583 [    INFO] [1139/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887011-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:48,695 [    INFO] [1140/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144124_ophys.nwb: OK
+2026-12-22 15:23:52,389 [    INFO] [1141/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887008_ophys.nwb: OK
+2026-12-22 15:23:55,110 [    INFO] [1142/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825966-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:59,042 [    INFO] [1143/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887014-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:23:59,353 [    INFO] [1144/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825973-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:04,298 [    INFO] [1145/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884505_ophys.nwb: OK
+2026-12-22 15:24:04,327 [    INFO] [1146/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598881_ophys.nwb: OK
+2026-12-22 15:24:06,141 [    INFO] [1147/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598888-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:08,805 [    INFO] [1148/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144132_ophys.nwb: OK
+2026-12-22 15:24:11,315 [    INFO] [1149/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144133_ophys.nwb: OK
+2026-12-22 15:24:13,563 [    INFO] [1150/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884511_ophys.nwb: OK
+2026-12-22 15:24:15,678 [    INFO] [1151/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825963-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:17,493 [    INFO] [1152/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884502-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:22,204 [    INFO] [1153/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825965_ophys.nwb: OK
+2026-12-22 15:24:22,448 [    INFO] [1154/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825968-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:23,324 [    INFO] [1155/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144126-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:28,146 [    INFO] [1156/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598879-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:29,582 [    INFO] [1157/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144130_ophys.nwb: OK
+2026-12-22 15:24:29,737 [    INFO] [1158/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598882-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:32,517 [    INFO] [1159/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887013-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:33,786 [    INFO] [1160/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598885-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:39,408 [    INFO] [1161/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884505-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:41,600 [    INFO] [1162/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598879_ophys.nwb: OK
+2026-12-22 15:24:43,748 [    INFO] [1163/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887011_ophys.nwb: OK
+2026-12-22 15:24:45,356 [    INFO] [1164/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144133-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:47,448 [    INFO] [1165/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887021_ophys.nwb: OK
+2026-12-22 15:24:49,245 [    INFO] [1166/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884514_ophys.nwb: OK
+2026-12-22 15:24:50,086 [    INFO] [1167/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598882_ophys.nwb: OK
+2026-12-22 15:24:50,385 [    INFO] [1168/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598891_ophys.nwb: OK
+2026-12-22 15:24:57,086 [    INFO] [1169/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144130-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:24:59,480 [    INFO] [1170/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598891-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:03,050 [    INFO] [1171/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884508_ophys.nwb: OK
+2026-12-22 15:25:03,228 [    INFO] [1172/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144127_ophys.nwb: OK
+2026-12-22 15:25:06,101 [    INFO] [1173/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144126_ophys.nwb: OK
+2026-12-22 15:25:06,843 [    INFO] [1174/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598884_ophys.nwb: OK
+2026-12-22 15:25:07,285 [    INFO] [1175/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598889_ophys.nwb: OK
+2026-12-22 15:25:08,820 [    INFO] [1176/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884507_ophys.nwb: OK
+2026-12-22 15:25:13,757 [    INFO] [1177/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598889-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:16,476 [    INFO] [1178/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598884-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:20,701 [    INFO] [1179/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598881-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:21,659 [    INFO] [1180/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884511-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:23,298 [    INFO] [1181/1197] sub-686381/sub-686381_ses-1301762588-acq-1301884510-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:24,903 [    INFO] [1182/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825977-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:25,844 [    INFO] [1183/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144124-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:26,502 [    INFO] [1184/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144129-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:31,704 [    INFO] [1185/1197] sub-686381/sub-686381_ses-1298485241-acq-1298598888_ophys.nwb: OK
+2026-12-22 15:25:34,288 [    INFO] [1186/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144132-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:39,825 [    INFO] [1187/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887019-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:40,737 [    INFO] [1188/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144135_ophys.nwb: OK
+2026-12-22 15:25:40,956 [    INFO] [1189/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887018-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:42,386 [    INFO] [1190/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825969-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:43,456 [    INFO] [1191/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144135-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:46,290 [    INFO] [1192/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887010_ophys.nwb: OK
+2026-12-22 15:25:49,193 [    INFO] [1193/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825966_ophys.nwb: OK
+2026-12-22 15:25:51,062 [    INFO] [1194/1197] sub-686381/sub-686381_ses-1302747806-acq-1302825977_ophys.nwb: OK
+2026-12-22 15:25:55,054 [    INFO] [1195/1197] sub-686381/sub-686381_ses-1298835451-acq-1299144127-raw-movies_ophys.nwb: 1 issue
+2026-12-22 15:25:57,864 [    INFO] [1196/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887013_ophys.nwb: OK
+2026-12-22 15:25:58,095 [    INFO] [1197/1197] sub-686381/sub-686381_ses-1299756327-acq-1299887018_ophys.nwb: OK
+2026-12-22 15:25:59,910 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1986
+By severity:
+  ERROR: 136
+  WARNING: 653
+  INFO: 1197
+By validator:
+  dandi: 1197
+  nwbinspector: 653
+  pynwb: 136
+By standard:
+  DANDI-LAYOUT: 1197
+  N/A: 653
+  NWB: 136
+2026-12-22 15:25:59,914 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.39.52Z-4083.log
+2026-12-22 15:26:00,927 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-15.26.00Z-260682.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
