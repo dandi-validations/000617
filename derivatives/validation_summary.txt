@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 1986
+By severity:
+  ERROR: 136
+  WARNING: 653
+  INFO: 1197
+By validator:
+  dandi: 1197
+  nwbinspector: 653
+  pynwb: 136
+By standard:
+  DANDI-LAYOUT: 1197
+  N/A: 653
+  NWB: 136
